@@ -1,20 +1,18 @@
 # msx
 
-*Start files that point Media Station X to the [POZ-ТВ](https://github.com/vlapozidis/poz-tv-ru) menu.*
+A small helper repo for [POZ-ТВ](https://github.com/vlapozidis/poz-tv-ru), a menu of free TV channels for Smart TVs. There are no channels here, only the files that send the TV to the right menu.
 
-Μικρό βοηθητικό repo για το [POZ-ТВ](https://github.com/vlapozidis/poz-tv-ru), ένα μενού με δωρεάν κανάλια για Smart TV. Εδώ δεν υπάρχουν κανάλια, μόνο η οδηγία που στέλνει την τηλεόραση στο σωστό μενού.
+## Why it exists
 
-## Γιατί υπάρχει
+When you enter `vlapozidis.github.io` in the Media Station X app, it always looks for `vlapozidis.github.io/msx/start.json`. For the file to be found there, this repo has to be named exactly `msx`.
 
-Όταν γράφεις `vlapozidis.github.io` στην εφαρμογή Media Station X, εκείνη ψάχνει πάντα το αρχείο `vlapozidis.github.io/msx/start.json`. Για να βρεθεί εκεί, το repo πρέπει να λέγεται ακριβώς `msx`.
-
-| Αρχείο | Τι κάνει |
+| File | What it does |
 |---|---|
-| `start.json` | Διαβάζεται στην πρώτη ρύθμιση και δίνει το όνομα και τη διεύθυνση του μενού |
-| `menu.json` | Στέλνει στο ίδιο μενού όσες τηλεοράσεις είχαν ρυθμιστεί με την παλιά διεύθυνση |
+| `start.json` | Read during setup; gives the name and address of the menu |
+| `menu.json` | Sends TVs that were set up with the old address to the same menu |
 
-## Προσοχή
+## Please note
 
-Αν αυτό το repo μετονομαστεί, σβηστεί ή γίνει private, οι τηλεοράσεις μπορεί να μη βρίσκουν πια τα κανάλια.
+If this repo is renamed, deleted or made private, TVs may no longer find the channels.
 
-Οι οδηγίες εγκατάστασης και όλα τα υπόλοιπα είναι στο [poz-tv-ru](https://github.com/vlapozidis/poz-tv-ru).
+Setup instructions and everything else are in [poz-tv-ru](https://github.com/vlapozidis/poz-tv-ru).
